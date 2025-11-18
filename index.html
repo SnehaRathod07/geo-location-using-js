@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theater Ticket Booking</title>
+  <link rel="icon" type="image/jpg" href="https://www.shutterstock.com/image-photo/movie-theater-entrance-interior-blur-260nw-2141337051.jpg">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDCQVVMpDKgO1LZzGHxAIDGhNOpkrRCiaw&callback=initMap" async defer></script>
+</head>
+<body>
+  <div class="header">
+    <h2>Welcome to CineWorld Booking</h2>
+  </div>
+
+  <div class="container">
+    <div class="contact">
+      <form id="loginForm">
+        <h2>Book Your Show Ticket</h2>
+
+        <div class="input-field">
+          <label>Full Name</label>
+          <input type="text" name="username" placeholder="Enter your name"/>
+        </div>
+
+        <div class="input-field">
+          <label>Mobile Number</label>
+          <input type="number" name="number" placeholder="Enter mobile number"/> 
+        </div>
+
+        <div class="input-field">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="Enter email">
+        </div>
+
+        <div class="input-field">
+          <label>Movie Name</label>
+          <input type="text" name="movie" placeholder="Enter movie name"/>
+        </div>
+
+        <div class="input-field">
+          <label>Number of Tickets</label>
+          <input type="number" name="tickets" placeholder="Enter number of tickets"/>
+        </div>
+
+        <p id="msg">Thank You for booking. Enjoy your show!</p>
+        <button>Book Now</button>
+      </form>
+    </div>
+
+    <div class="location">
+      <h2><i class="ri-map-pin-line"></i> Our Theater Location</h2>
+      <div id="map"></div>
+    </div>
+  </div>
+</body>
+</html>
